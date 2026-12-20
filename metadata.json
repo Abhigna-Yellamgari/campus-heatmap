@@ -1,0 +1,6 @@
+{
+  "name": "Campus Heatmap of Problems – RGUKT Basar",
+  "description": "Campus issue reporting, worker dispatch, analytics, and interactive building-level heatmap for RGUKT Basar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
